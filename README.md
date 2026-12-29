@@ -8,6 +8,10 @@
 
 SHA-256: `b460d1aadd9d3e625bd286598486c63f2a916e69c638b619dc47065aff13869a`
 
+> **Graphics notice:** Android v1.0 does not reproduce every graphical effect in the original PC release. Some 3D models, shadows, blur, bloom and scene-specific effects are simplified or missing. See [graphics differences](#graphics-differences-from-the-original-pc-version).
+>
+> **หมายเหตุด้านกราฟิก:** Android v1.0 ยังแสดงกราฟิกไม่ครบเท่ากับ PC ต้นฉบับ อ่านรายละเอียดได้ใน [ความแตกต่างด้านกราฟิก](#ความแตกต่างด้านกราฟิกจากเวอร์ชัน-pc-ต้นฉบับ)
+
 ---
 
 ## English
@@ -48,6 +52,24 @@ Download **[FF6-HD2D-1.0-arm64.apk](https://github.com/nightmoon-kill/FF6-HighDe
 - Cheats target the US ROM. Translated ROMs and ROM hacks may not support all codes.
 - Dual-screen mode requires a secondary display recognized by Android. The map tracker shows positions visited during the current session. Auto A repeatedly presses the confirm button; it is not a battle AI.
 - The application has passed build and code-level tests, but not every scene or dual-screen device has been tested. ROM persistence after restarting still needs verification on physical hardware.
+
+### Graphics differences from the original PC version
+
+**Android v1.0 is not a feature-complete port of the original PC renderer.** It is a separate mobile rendering implementation based on NONPLAE Pocket and the SNES emulation core. Expect differences even when HD-2D mode is enabled.
+
+| Graphics feature | Current Android limitation |
+| --- | --- |
+| 3D characters and models | Some objects and characters that have detailed 3D representations on PC are displayed as upright SNES sprites or simplified geometry on Android. For example, the opening snowy march towards Narshe does not reproduce the PC's detailed 3D Magitek Armor models. This can look like missing textures, but the corresponding 3D model and material data are not present in the Android implementation. |
+| Textures and environments | Android derives many surfaces from the original SNES graphics and reconstructs simplified terrain and selected structures. PC-specific scene geometry, material detail and environmental effects are not fully available. |
+| Lighting and shadows | Basic lighting, shadow maps and contact shadows are implemented in supported scenes, but their coverage and quality are not equivalent to the PC renderer. Some shadows, local light sources and reflections may be simplified or absent. |
+| Depth of field (blur) | Android uses an approximate blur based mainly on screen position in supported scenes. It does not reproduce the PC's full depth-of-field appearance. |
+| Bloom and glow | Bloom shaders are included, and some scenes have an emissive glow, but the general bloom pass is not fully integrated into the active rendering pipeline. Highlights and light glow may therefore look weaker or differ from PC. |
+| Weather and battle effects | Snow, mist, particles and spell effects are implemented only where supported by the mobile renderer. Their density, lighting, animation and timing may differ; some effects may be missing. |
+| Scene coverage | The Android renderer recognizes selected maps and scene types. Unsupported scenes or incompatible ROM revisions may fall back to the original SNES image. |
+
+**Why these differences exist:** The original [FF6-HD2D by Saieno Studios](https://github.com/saieno/FF6-HD2D) uses a custom desktop renderer built for OpenGL 4.5. Its release documentation states that the engine source and build tools are private, and that shaders and other data are built into the executable. The available Android project does not contain the complete PC rendering engine or all its scene-specific resources. Android instead uses a separate OpenGL ES 3.0 implementation, requiring different shader and rendering paths. These limitations are primarily due to incomplete feature and asset parity, not simply the mobile device's processing power.
+
+Achieving closer visual parity would require access to the original rendering code and relevant resources with permission to use them, followed by adaptation and testing on Android. The current v1.0 remains unchanged; this section documents its known limitations, not a promise that all PC effects will be added.
 
 ### Credits
 
@@ -106,6 +128,24 @@ This is an unofficial, non-commercial fan project. It is not affiliated with or 
 - สูตรโกงอ้างอิง ROM US; ROM แปลไทยและ ROM hack อาจไม่รองรับทุกสูตร
 - Dual-screen ใช้จอที่สองที่ Android ตรวจพบ; Map tracker แสดงตำแหน่งที่เดินผ่านใน session และ Auto A เป็นเพียงการกดยืนยันซ้ำ ไม่ใช่ AI ต่อสู้
 - ผ่านการบิลด์และชุดทดสอบโค้ดแล้ว แต่ยังไม่ได้ทดสอบครบทุกฉากหรืออุปกรณ์สองจอ และยังต้องตรวจสอบการจำ ROM หลังรีสตาร์ตบนเครื่องจริง
+
+### ความแตกต่างด้านกราฟิกจากเวอร์ชัน PC ต้นฉบับ
+
+**Android v1.0 ยังไม่ใช่พอร์ตที่มีกราฟิกครบเท่ากับ PC** แต่เป็นระบบเรนเดอร์สำหรับมือถือที่พัฒนาต่อจาก NONPLAE Pocket และแกนจำลอง SNES ดังนั้นแม้เปิดโหมด HD-2D แล้ว ภาพบางฉากก็อาจแตกต่างจากต้นฉบับ
+
+| ระบบกราฟิก | ข้อจำกัดของ Android ปัจจุบัน |
+| --- | --- |
+| โมเดลตัวละครและวัตถุ 3D | ตัวละครและวัตถุบางส่วนที่ PC ใช้โมเดล 3D รายละเอียดสูง บน Android ยังใช้สไปรต์ SNES แบบตั้งบนฉากหรือโมเดลอย่างง่าย ตัวอย่างคือฉากเดินฝ่าหิมะเข้าสู่เมือง Narshe ช่วงเปิดเกม ซึ่งยังไม่มีโมเดล Magitek Armor 3D ละเอียดแบบ PC อาจดูเหมือน Texture หาย แต่จริง ๆ แล้วข้อมูลโมเดลและวัสดุนั้นไม่มีอยู่ในระบบ Android ปัจจุบัน |
+| Texture และฉาก | Android ใช้กราฟิก SNES ต้นฉบับมาสร้างพื้นผิว ภูมิประเทศ และสิ่งปลูกสร้างบางส่วนขึ้นใหม่ รายละเอียดโมเดล วัสดุ และเอฟเฟกต์สภาพแวดล้อมเฉพาะฉากจาก PC ยังมีไม่ครบ |
+| แสงและเงา (Lighting / Shadow) | มีระบบแสงพื้นฐาน Shadow Map และเงาสัมผัสพื้นในฉากที่รองรับ แต่คุณภาพและความครอบคลุมยังไม่เท่ากับ PC เงา แหล่งกำเนิดแสงเฉพาะจุด และเงาสะท้อนบางส่วนอาจลดรายละเอียดลงหรือไม่แสดง |
+| Depth of Field (Blur) | ใช้การเบลอโดยประมาณตามตำแหน่งบนจอเป็นหลักในฉากที่รองรับ ยังไม่สามารถแสดงความชัดลึกได้เหมือนระบบ PC ทั้งหมด |
+| Bloom และ Glow | มี Shader สำหรับ Bloom และมีแสงเรืองในบางฉาก แต่ขั้นตอนประมวลผล Bloom ทั่วไปยังไม่ถูกใช้งานครบในเส้นทางเรนเดอร์หลัก แสงฟุ้งและแสงไฮไลต์จึงอาจอ่อนกว่าหรือแตกต่างจาก PC |
+| สภาพอากาศและเอฟเฟกต์ต่อสู้ | หิมะ หมอก อนุภาค และเอฟเฟกต์เวทมนตร์รองรับเฉพาะส่วนที่ระบบมือถือมีการนำไปใช้ ความหนาแน่น แสง การเคลื่อนไหว และจังหวะอาจแตกต่างกันหรือมีบางเอฟเฟกต์ที่ไม่แสดง |
+| การรองรับฉาก | ระบบ Android ตรวจจับแผนที่และประเภทฉากที่รองรับเป็นหลัก ฉากที่ไม่รองรับหรือ ROM revision ที่ไม่เข้ากันอาจกลับไปแสดงภาพ SNES ดั้งเดิม |
+
+**สาเหตุที่ภาพไม่เหมือน PC:** โปรเจกต์ต้นฉบับ [FF6-HD2D ของ Saieno Studios](https://github.com/saieno/FF6-HD2D) ใช้ระบบเรนเดอร์เฉพาะสำหรับ OpenGL 4.5 บน PC โดยเอกสารต้นฉบับระบุว่า Source Code ของเอนจินและเครื่องมือบิลด์ยังเป็นส่วนตัว และ Shader กับข้อมูลทรัพยากรต่าง ๆ ถูกฝังไว้ในไฟล์ Executable ส่วน Source Code Android ที่มีอยู่ไม่ได้รวมระบบเรนเดอร์ PC และทรัพยากรเฉพาะฉากทั้งหมด จึงใช้ระบบ OpenGL ES 3.0 ที่พัฒนาแยกและมีเส้นทางการเรนเดอร์กับ Shader ต่างกัน ข้อจำกัดเหล่านี้จึงเกิดจากความไม่ครบถ้วนของระบบกราฟิกและทรัพยากรเป็นหลัก ไม่ใช่เพียงเพราะเครื่อง Android มีประสิทธิภาพต่ำกว่า PC
+
+หากต้องการให้ภาพใกล้เคียงต้นฉบับมากขึ้น จำเป็นต้องมีโค้ดเรนเดอร์และทรัพยากรที่เกี่ยวข้องซึ่งได้รับอนุญาตให้ใช้งาน แล้วจึงพอร์ตและทดสอบบน Android เพิ่มเติม ตัวแอป v1.0 ในปัจจุบันยังไม่ได้แก้ไข ส่วนนี้เป็นการแจ้งข้อจำกัดที่ทราบ ไม่ใช่การรับประกันว่าจะเพิ่มเอฟเฟกต์จาก PC ได้ทั้งหมด
 
 ### เครดิตและคำขอบคุณ
 
