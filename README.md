@@ -2,22 +2,86 @@
 
 **FF6-HD2D 1.0 — Mod by นักป้ายยา (Convince2Pay)**
 
-แอปเล่น Final Fantasy VI / Final Fantasy III (SNES) บน Android ที่ปรับปรุงจาก NONPLAE Pocket เพื่อประสบการณ์บนเครื่องเกมพกพา รองรับการสลับภาพ 2D ดั้งเดิมกับ HD-2D ในฉากที่รองรับ รวมถึงการใช้จอยจริงและหน้าจอที่สอง
+[English](#english) | [ภาษาไทย](#ภาษาไทย)
 
-An unofficial Android player mod for the SNES version of Final Fantasy VI (Final Fantasy III in the US), adapted for Android handhelds.
-
-## ดาวน์โหลด / Download
-
-ดาวน์โหลด **[FF6-HD2D-1.0-arm64.apk](https://github.com/nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver/raw/refs/heads/main/FF6-HD2D-1.0-arm64.apk)** (ARM64) โดยตรงจาก repository
+**[Download APK / ดาวน์โหลด APK — v1.0 (ARM64)](https://github.com/nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver/raw/refs/heads/main/FF6-HD2D-1.0-arm64.apk)**
 
 SHA-256: `b460d1aadd9d3e625bd286598486c63f2a916e69c638b619dc47065aff13869a`
+
+---
+
+## English
+
+FF6-HD2D is an unofficial Android player mod for the SNES version of Final Fantasy VI (released as Final Fantasy III in the US), adapted from NONPLAE Pocket for Android handhelds. It supports switching between original 2D and HD-2D rendering in supported scenes, physical controllers, and a second-screen companion.
+
+### Download and requirements
+
+Download **[FF6-HD2D-1.0-arm64.apk](https://github.com/nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver/raw/refs/heads/main/FF6-HD2D-1.0-arm64.apk)** directly from this repository.
+
+- Version: **1.0**
+- Android 11 or later, ARM64 (arm64-v8a), and OpenGL ES 3.0.
+- Requires your own legally obtained `.sfc` or `.smc` ROM. No game ROM or soundtrack is included.
+- If you already have the FF6-HD2D Dev build from this mod installed, install the update over it to preserve your saves. If the signing certificates differ, back up your saves before uninstalling the old app.
+
+### Features
+
+- Switch between HD-2D and original rendering during gameplay in supported scenes.
+- Physical controller support, hideable touch controls, and adjustable touch-control opacity.
+- Fit-to-screen scaling that preserves the original aspect ratio, with an optional decorative border.
+- Five save state and load state slots per ROM.
+- Game speed controls: 1×, 2×, and 4×.
+- Cheat menu with 47 groups of Game Genie codes for the US ROM.
+- Dual-screen companion with Party, Battle, Map tracker, Items, Key items, Extras, HP/MP, Gil, and enemy information.
+- Remembers the last selected ROM after closing the app. Select your ROM once, then use **Play last ROM**.
+- Fixes the full-screen highlight triggered by button presses and improves the in-game HUD layout.
+
+### Getting started
+
+1. Install the APK on a compatible Android device.
+2. Open FF6-HD2D and select **Choose ROM** to locate your game file.
+3. Configure the overlay, controls, border, and dual-screen mode in **Settings**.
+4. Next time, select **Play last ROM** to reopen the same file. If the file is moved or deleted, or its read permission is revoked, select it again.
+
+### Known limitations
+
+- Some HD-2D scenes may look different from the PC version or fall back to original SNES rendering.
+- Cheats target the US ROM. Translated ROMs and ROM hacks may not support all codes.
+- Dual-screen mode requires a secondary display recognized by Android. The map tracker shows positions visited during the current session. Auto A repeatedly presses the confirm button; it is not a battle AI.
+- The application has passed build and code-level tests, but not every scene or dual-screen device has been tested. ROM persistence after restarting still needs verification on physical hardware.
+
+### Credits
+
+- **[saieno / Saieno Studios — FF6-HD2D](https://github.com/saieno/FF6-HD2D)** — Original PC HD-2D project and visual effects inspiration.
+- **[GeigeeTech — AtmaRecomp](https://github.com/GeigeeTech/AtmaRecomp)** — Inspiration and reference for the dual-screen companion concept. This Android implementation uses its own SNES core.
+- **[นอนแปล (NONPLAE)](https://www.facebook.com/profile.php?id=61593253431627)** — Credit for the original Android / NONPLAE Pocket version.
+- **LakeSnes — angelo_wf and contributors** — SNES emulation core, MIT License. The license and copyright notice are included in the APK at `assets/LakeSnes.txt`.
+- **[นักป้ายยา / Convince2Pay](https://www.youtube.com/@convince2pay)** — Android mod development and improvements.
+
+Thank you to all the developers and communities who made this project possible.
+
+### Distribution and disclaimer
+
+This repository distributes APK files, README documentation, and release notes only. Android mod source code, game ROMs, save files, and signing keys are not published here.
+
+This is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Square Enix, Saieno Studios, or the AtmaRecomp project. Final Fantasy VI and its original content belong to their respective rights holders. The referenced upstream projects retain their own licensing terms; credits are not a grant of rights to third-party material.
+
+
+---
+
+## ภาษาไทย
+
+แอปเล่น Final Fantasy VI / Final Fantasy III (SNES) บน Android ที่ปรับปรุงจาก NONPLAE Pocket เพื่อประสบการณ์บนเครื่องเกมพกพา รองรับการสลับภาพ 2D ดั้งเดิมกับ HD-2D ในฉากที่รองรับ รวมถึงการใช้จอยจริงและหน้าจอที่สอง
+
+### ดาวน์โหลดและความต้องการระบบ
+
+ดาวน์โหลด **[FF6-HD2D-1.0-arm64.apk](https://github.com/nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver/raw/refs/heads/main/FF6-HD2D-1.0-arm64.apk)** (ARM64) โดยตรงจาก repository
 
 - Version: **1.0**
 - Android 11 ขึ้นไป / ARM64 (arm64-v8a) / OpenGL ES 3.0
 - ต้องใช้ ROM .sfc หรือ .smc ที่คุณมีสิทธิ์ใช้งานเอง แอปไม่รวม ROM หรือไฟล์เพลงเกม
 - หากเคยติดตั้ง FF6-HD2D Dev จากชุด Mod นี้ ให้ติดตั้งทับเพื่อรักษาข้อมูลเซฟ หากลายเซ็นไม่ตรงกัน ไม่ควรถอนแอปเดิมก่อนสำรองเซฟ
 
-## ฟีเจอร์ / Features
+### ฟีเจอร์
 
 - สลับ HD-2D / Original ได้ระหว่างเล่น (เฉพาะฉากที่รองรับ HD-2D)
 - รองรับจอยจริง และซ่อน/ปรับความโปร่งใสปุ่มสัมผัสได้
@@ -29,21 +93,21 @@ SHA-256: `b460d1aadd9d3e625bd286598486c63f2a916e69c638b619dc47065aff13869a`
 - จดจำ ROM ล่าสุดหลังปิดแอป: เลือกไฟล์ครั้งแรก จากนั้นกด **Play last ROM**
 - แก้การไฮไลต์เต็มจอเมื่อกดปุ่ม และจัดตำแหน่ง HUD ใหม่
 
-## วิธีเริ่มใช้งาน / Getting started
+### วิธีเริ่มใช้งาน
 
 1. ติดตั้ง APK บนอุปกรณ์ Android ที่รองรับ
 2. เปิด FF6-HD2D แล้วกด Choose ROM เพื่อเลือกไฟล์เกมของคุณ
 3. ตั้งค่า Overlay, ปุ่มควบคุม, Border และ Dual-screen ใน Settings ตามต้องการ
 4. ครั้งถัดไปกด Play last ROM เพื่อเปิดไฟล์เดิม (หากย้าย/ลบไฟล์หรือสิทธิ์อ่านหมดอายุ ต้องเลือกใหม่)
 
-## ข้อจำกัด / Known limitations
+### ข้อจำกัด
 
 - การแสดงผล HD-2D บางฉากอาจต่างจากเวอร์ชัน PC หรือแสดงภาพ SNES ดั้งเดิม
 - สูตรโกงอ้างอิง ROM US; ROM แปลไทยและ ROM hack อาจไม่รองรับทุกสูตร
 - Dual-screen ใช้จอที่สองที่ Android ตรวจพบ; Map tracker แสดงตำแหน่งที่เดินผ่านใน session และ Auto A เป็นเพียงการกดยืนยันซ้ำ ไม่ใช่ AI ต่อสู้
 - ผ่านการบิลด์และชุดทดสอบโค้ดแล้ว แต่ยังไม่ได้ทดสอบครบทุกฉากหรืออุปกรณ์สองจอ และยังต้องตรวจสอบการจำ ROM หลังรีสตาร์ตบนเครื่องจริง
 
-## Credits / ขอขอบคุณ
+### เครดิตและคำขอบคุณ
 
 - **[saieno / Saieno Studios — FF6-HD2D](https://github.com/saieno/FF6-HD2D)** — โปรเจกต์ HD-2D ต้นแบบบน PC และแนวทางงานภาพ/เอฟเฟกต์
 - **[GeigeeTech — AtmaRecomp](https://github.com/GeigeeTech/AtmaRecomp)** — แรงบันดาลใจและข้อมูลอ้างอิงสำหรับแนวคิด Dual-screen Companion (ระบบ Android นี้ใช้แกน SNES ของตัวเอง)
@@ -53,8 +117,8 @@ SHA-256: `b460d1aadd9d3e625bd286598486c63f2a916e69c638b619dc47065aff13869a`
 
 ขอบคุณทุกผู้พัฒนาและชุมชนที่ทำให้โปรเจกต์นี้เกิดขึ้นได้
 
-## ข้อมูลการเผยแพร่ / Distribution
+### ข้อมูลการเผยแพร่และข้อสงวนสิทธิ์
 
 Repository นี้ใช้เผยแพร่ APK, README และ Release notes เท่านั้น ไม่อัปโหลดซอร์สโค้ดของ Android mod, ROM, ไฟล์เซฟ, หรือคีย์เซ็นแอป
 
-This is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Square Enix, Saieno Studios, or the AtmaRecomp project. Final Fantasy VI and its original content belong to their respective rights holders. The referenced upstream projects retain their own licensing terms; credits are not a grant of rights to third-party material.
+โปรเจกต์แฟนเกมที่ไม่เป็นทางการและไม่ใช่เพื่อการค้า ไม่ได้มีความเกี่ยวข้องหรือได้รับการรับรองจาก Square Enix, Saieno Studios หรือ AtmaRecomp สิทธิ์ใน Final Fantasy VI และเนื้อหาต้นฉบับเป็นของเจ้าของสิทธิ์ตามกฎหมาย โปรเจกต์ต้นทางแต่ละแห่งยังอยู่ภายใต้เงื่อนไขสัญญาอนุญาตของตนเอง การให้เครดิตไม่ถือเป็นการได้รับสิทธิ์ในการใช้เนื้อหาของบุคคลอื่น
