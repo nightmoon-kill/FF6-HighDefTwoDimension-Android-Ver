@@ -8,7 +8,9 @@ An unofficial Android player mod for the SNES version of Final Fantasy VI (Final
 
 ## ดาวน์โหลด / Download
 
-ดาวน์โหลดไฟล์ **APK (ARM64)** จาก [Releases](../../releases) ของ repo นี้
+ดาวน์โหลด **[FF6-HD2D-1.0-arm64.apk](https://github.com/nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver/raw/refs/heads/main/FF6-HD2D-1.0-arm64.apk)** (ARM64) โดยตรงจาก repository
+
+SHA-256: `b460d1aadd9d3e625bd286598486c63f2a916e69c638b619dc47065aff13869a`
 
 - Version: **1.0**
 - Android 11 ขึ้นไป / ARM64 (arm64-v8a) / OpenGL ES 3.0
