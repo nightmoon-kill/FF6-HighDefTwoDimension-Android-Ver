@@ -2,6 +2,8 @@
 
 **FF6-HD2D 1.0 — Mod by นักป้ายยา (Convince2Pay)**
 
+<img width="5712" height="4284" alt="IMG_0924" src="https://github.com/user-attachments/assets/15fe8c61-363c-4c6f-9efe-9898a9799a10" />
+
 [English](#english) | [ภาษาไทย](#ภาษาไทย)
 
 **[Download APK / ดาวน์โหลด APK — v1.0 (ARM64)](https://github.com/nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver/raw/refs/heads/main/FF6-HD2D-1.0-arm64.apk)**
